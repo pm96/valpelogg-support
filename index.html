@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valpelogg – Støtte</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #fdf8f0;
+      --surface: #ffffff;
+      --accent:  #c27a2a;
+      --text:    #1c1c1e;
+      --muted:   #6c6c70;
+      --border:  #e5e0d8;
+      --radius:  14px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg:      #0e0d12;
+        --surface: #1c1b22;
+        --accent:  #e09040;
+        --text:    #f2f0eb;
+        --muted:   #a0a0a8;
+        --border:  #2e2c38;
+      }
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+
+    header .icon { font-size: 3rem; display: block; margin-bottom: 0.5rem; }
+    header h1 { font-size: 1.75rem; font-weight: 700; }
+    header p  { color: var(--muted); margin-top: 0.3rem; }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      padding: 0.75rem 1.5rem;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    main {
+      max-width: 680px;
+      margin: 2rem auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 2rem 0 1rem;
+      color: var(--accent);
+    }
+
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 0.75rem;
+      overflow: hidden;
+    }
+
+    summary {
+      padding: 1rem 1.25rem;
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    summary::after {
+      content: "›";
+      font-size: 1.2rem;
+      color: var(--muted);
+      transition: transform 0.2s;
+    }
+
+    details[open] summary::after { transform: rotate(90deg); }
+
+    details p, details ul {
+      padding: 0 1.25rem 1rem;
+      color: var(--muted);
+    }
+
+    details ul { padding-left: 2.5rem; }
+    details li { margin-bottom: 0.3rem; }
+
+    .contact {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-top: 2rem;
+      text-align: center;
+    }
+
+    .contact p { color: var(--muted); margin-bottom: 0.75rem; }
+
+    .contact a {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.6rem 1.5rem;
+      border-radius: 980px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      padding: 2rem 1rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="icon">🐾</span>
+  <h1>Valpelogg</h1>
+  <p>Sporing av valperoutiner – tiss, bæsj, søvn og mat</p>
+</header>
+
+<nav>
+  <a href="index.html">Støtte</a>
+  <a href="privacy.html">Personvern</a>
+</nav>
+
+<main>
+
+  <h2>Kom i gang</h2>
+
+  <details>
+    <summary>Hvordan registrerer jeg en hendelse?</summary>
+    <p>Åpne <strong>I dag</strong>-fanen og trykk på en av hurtigknappene: Tiss ute, Bæsj ute, Uhell, Mat eller Sovnet/Våknet. Hendelsen registreres umiddelbart med gjeldende tidspunkt.</p>
+  </details>
+
+  <details>
+    <summary>Kan jeg tilbakedatere en hendelse?</summary>
+    <p>Ja. Hold inne en hurtigknapp for å åpne manuell registrering, der du kan velge dato og klokkeslett selv. Du kan også trykke på en hendelse i Historikk-fanen for å redigere den.</p>
+  </details>
+
+  <details>
+    <summary>Hvordan angrer jeg en registrering?</summary>
+    <p>Etter at du har trykket en knapp vises et angre-varsel nederst på skjermen i 4 sekunder. Trykk <strong>Angre</strong> for å slette den siste hendelsen umiddelbart.</p>
+  </details>
+
+  <h2>Søvnsporing</h2>
+
+  <details>
+    <summary>Hvordan fungerer søvnsporingen?</summary>
+    <p>Trykk <strong>Sovnet</strong> når valpen legger seg. Knappen endres til <strong>Våknet</strong>. Trykk igjen når valpen våkner. Varighet beregnes automatisk og vises i Historikk og Statistikk.</p>
+  </details>
+
+  <details>
+    <summary>Hva skjer om søvn strekker seg over midnatt?</summary>
+    <p>Ingen problem – appen håndterer søvn over midnatt korrekt. Varigheten fordeles mellom de to dagene i statistikken.</p>
+  </details>
+
+  <h2>Historikk og statistikk</h2>
+
+  <details>
+    <summary>Hvordan ser jeg tidligere dager?</summary>
+    <p>Gå til <strong>Historikk</strong>-fanen og bruk pilene til å navigere mellom dager. Trykk på datoetiketten for å hoppe tilbake til i dag.</p>
+  </details>
+
+  <details>
+    <summary>Hva viser Statistikk?</summary>
+    <p>Statistikk-visningen viser de siste 7 dagene med antall dobesøk ute, uhell, måltider og total søvntid per dag. Ingen grafer – kun faktatall.</p>
+  </details>
+
+  <h2>Varsler</h2>
+
+  <details>
+    <summary>Hvordan aktiverer jeg påminnelser om tiss?</summary>
+    <p>Gå til <strong>Innstillinger → Påminnelser</strong> og slå på tiss-påminnelse. Velg ønsket intervall. Appen ber om tillatelse til å sende varsler første gang du aktiverer funksjonen.</p>
+  </details>
+
+  <details>
+    <summary>Varsler fungerer ikke – hva gjør jeg?</summary>
+    <ul>
+      <li>Sjekk at varsler er tillatt i iOS Innstillinger → Valpelogg → Varsler.</li>
+      <li>Sjekk at Fokus-modus ikke blokkerer varsler fra appen.</li>
+      <li>Registrer en ny tiss-hendelse – varselet planlegges på nytt fra det tidspunktet.</li>
+    </ul>
+  </details>
+
+  <h2>Eksport og sletting</h2>
+
+  <details>
+    <summary>Hvordan eksporterer jeg dataene mine?</summary>
+    <p>Gå til <strong>Innstillinger → Eksporter data</strong>. Du får en CSV-fil med alle hendelser som kan åpnes i Numbers, Excel eller sendes via e-post.</p>
+  </details>
+
+  <details>
+    <summary>Hvordan sletter jeg alle data?</summary>
+    <p>Gå til <strong>Innstillinger → Slett alle data</strong>. Du blir bedt om å bekrefte. Dette sletter alle hendelser, søvnøkter og valpeprofilen permanent.</p>
+  </details>
+
+  <div class="contact">
+    <p>Fant du ikke svaret du lette etter? Ta kontakt, så hjelper vi deg.</p>
+    <a href="mailto:palo@redpill-linpro.com">Send e-post</a>
+  </div>
+
+</main>
+
+<footer>
+  &copy; 2025 Valpelogg &nbsp;·&nbsp; <a href="privacy.html" style="color:inherit">Personvernerklæring</a>
+</footer>
+
+</body>
+</html>

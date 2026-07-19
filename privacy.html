@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valpelogg – Personvernerklæring</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #fdf8f0;
+      --surface: #ffffff;
+      --accent:  #c27a2a;
+      --text:    #1c1c1e;
+      --muted:   #6c6c70;
+      --border:  #e5e0d8;
+      --radius:  14px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg:      #0e0d12;
+        --surface: #1c1b22;
+        --accent:  #e09040;
+        --text:    #f2f0eb;
+        --muted:   #a0a0a8;
+        --border:  #2e2c38;
+      }
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+
+    header .icon { font-size: 3rem; display: block; margin-bottom: 0.5rem; }
+    header h1 { font-size: 1.75rem; font-weight: 700; }
+    header p  { color: var(--muted); margin-top: 0.3rem; }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      padding: 0.75rem 1.5rem;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    main {
+      max-width: 680px;
+      margin: 2rem auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    .updated {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 2rem 0 0.6rem;
+      color: var(--accent);
+    }
+
+    p { margin-bottom: 0.9rem; color: var(--text); }
+
+    ul {
+      margin: 0.5rem 0 1rem 1.5rem;
+      color: var(--text);
+    }
+
+    li { margin-bottom: 0.4rem; }
+
+    .highlight {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      padding: 2rem 1rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="icon">🐾</span>
+  <h1>Valpelogg</h1>
+  <p>Personvernerklæring</p>
+</header>
+
+<nav>
+  <a href="index.html">Støtte</a>
+  <a href="privacy.html">Personvern</a>
+</nav>
+
+<main>
+
+  <p class="updated">Sist oppdatert: juli 2025</p>
+
+  <div class="highlight">
+    Valpelogg samler ikke inn personopplysninger og sender ingen data til eksterne servere.
+  </div>
+
+  <h2>Hva appen lagrer</h2>
+  <p>Valpelogg lagrer kun data du selv registrerer:</p>
+  <ul>
+    <li>Valpens navn, fødselsdato og hjemkomstdato</li>
+    <li>Registrerte hendelser: tiss, bæsj, uhell, mat og søvn – med tidspunkt og valgfritt notat</li>
+    <li>Dine innstillinger for påminnelser og visningsvalg</li>
+    <li>Eventuelt profilbilde (lagres kun lokalt på enheten)</li>
+  </ul>
+
+  <h2>Hvor dataene lagres</h2>
+  <p>All data lagres lokalt på din iPhone ved hjelp av Apples SwiftData-rammeverk. Ingen data forlater enheten din uten din eksplisitte handling.</p>
+  <p>Dersom du aktiverer iCloud-synkronisering i fremtidige versjoner av appen, vil data lagres i din private iCloud-konto via Apples CloudKit. Du er den eneste som har tilgang til denne databasen – ikke vi.</p>
+
+  <h2>Deling av data</h2>
+  <p>Vi deler ikke data med noen tredjeparter. Appen inneholder ingen:</p>
+  <ul>
+    <li>Analyseverktøy eller sporingsbiblioteker</li>
+    <li>Reklamenettverk</li>
+    <li>Krasj-rapporteringstjenester fra tredjeparter</li>
+    <li>Sosiale medie-integrasjoner</li>
+  </ul>
+
+  <h2>Eksport</h2>
+  <p>Du kan eksportere alle dine data som en CSV-fil via Innstillinger i appen. Denne filen forlater kun enheten din dersom du aktivt velger å dele eller sende den.</p>
+
+  <h2>Sletting av data</h2>
+  <p>Du kan slette alle data permanent fra Innstillinger → Slett alle data. Avinstallerer du appen slettes all lokal data automatisk av iOS.</p>
+
+  <h2>Barns personvern</h2>
+  <p>Valpelogg er ikke rettet mot barn under 13 år og samler ikke bevisst inn data fra barn.</p>
+
+  <h2>Endringer i denne erklæringen</h2>
+  <p>Ved vesentlige endringer vil vi oppdatere datoen øverst på denne siden. Vi anbefaler å sjekke siden ved nye appversjoner.</p>
+
+  <h2>Kontakt</h2>
+  <p>Har du spørsmål om personvern i Valpelogg, ta gjerne kontakt:</p>
+  <p><a href="mailto:palo@redpill-linpro.com" style="color: var(--accent); font-weight: 600;">palo@redpill-linpro.com</a></p>
+
+</main>
+
+<footer>
+  &copy; 2025 Valpelogg &nbsp;·&nbsp; <a href="index.html" style="color:inherit">Støtteside</a>
+</footer>
+
+</body>
+</html>
